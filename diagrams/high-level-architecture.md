@@ -44,16 +44,6 @@ flowchart TD
     %% Direct Node-to-Node Security Link
     RailwayPrivate -.->|Enrolled Tailscale Node| Browser2
 
-    %% Styles
-    classDef public fill:#f9f,stroke:#333,stroke-width:2px;
-    classDef private fill:#bbf,stroke:#333,stroke-width:2px;
-    classDef data fill:#dfd,stroke:#333,stroke-width:2px;
-    classDef ext fill:#ddd,stroke:#333,stroke-width:2px;
-
-    class Browser1,VercelPublic,RailwayPublic public;
-    class Browser2,VercelPrivate,RailwayPrivate private;
-    class NeonDB data;
-    class Resend,GoogleSheets,AppyFlow ext;
 ```
 
 ## Architectural Highlights

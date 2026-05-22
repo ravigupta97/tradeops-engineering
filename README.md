@@ -50,11 +50,6 @@ flowchart TD
         F -->|Async Background Task| G(Google Sheets API)
         F -->|GSTIN Verification| H[AppyFlow GSTIN API]
     end
-
-    classDef public fill:#f9f,stroke:#333,stroke-width:2px;
-    classDef private fill:#bbf,stroke:#333,stroke-width:2px;
-    class B,C public;
-    class E,F private;
 ```
 
 *For a detailed container diagram and data-flow specifications, see [System Architecture](docs/system-architecture.md).*
