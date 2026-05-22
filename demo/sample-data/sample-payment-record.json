@@ -1,0 +1,9 @@
+{
+  "entry_type": "invoice",
+  "entry_id": "4a7b72db-fb2a-4df3-8d38-cd52d5b62b1a",
+  "amount": 40000.00,
+  "payment_date": "2026-05-22",
+  "payment_mode": "Bank Transfer",
+  "reference_number": "UTR9923381029",
+  "notes": "First partial payment received for INV-2026-048"
+}

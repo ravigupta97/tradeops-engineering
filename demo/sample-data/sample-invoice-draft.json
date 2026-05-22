@@ -1,0 +1,56 @@
+{
+  "invoice_number": "INV-2026-048",
+  "invoice_date": "2026-05-22",
+  "place_of_supply": "Maharashtra",
+  "po_number": "PO-9922A",
+  "vehicle_number": "MH-12-AB-1234",
+  "seller_details": {
+    "name": "Generic Seller Private Limited",
+    "gstin": "27AAAAA1111A1Z1",
+    "address": "101 Industrial Area, Phase II, Mumbai, Maharashtra, 400001",
+    "state": "Maharashtra",
+    "state_code": "27"
+  },
+  "buyer_details": {
+    "name": "Client Buyer Logistics Inc",
+    "gstin": "27BBBBB2222B2Z2",
+    "address": "456 Commercial Avenue, Sector 4, Pune, Maharashtra, 411001",
+    "state": "Maharashtra",
+    "state_code": "27"
+  },
+  "items": [
+    {
+      "name": "Industrial Grade Cotton Fabric (Grade A)",
+      "hsn": "52081190",
+      "qty": 500.00,
+      "unit": "MTR",
+      "rate": 150.00,
+      "amount": 75000.00,
+      "gst_rate": 5
+    },
+    {
+      "name": "Polyester Blend Thread Spools",
+      "hsn": "54011010",
+      "qty": 100.00,
+      "unit": "PCS",
+      "rate": 80.00,
+      "amount": 8000.00,
+      "gst_rate": 12
+    }
+  ],
+  "gst_type": "cgst_sgst",
+  "subtotal": 83000.00,
+  "cgst": 2355.00,
+  "sgst": 2355.00,
+  "igst": 0.00,
+  "round_off": 0.00,
+  "grand_total": 87710.00,
+  "amount_in_words": "Eighty Seven Thousand Seven Hundred Ten Rupees Only",
+  "bank_details": {
+    "bank_name": "State Bank of India",
+    "account_number": "12345678901",
+    "ifsc_code": "SBIN0001234",
+    "branch_name": "Main Branch, Mumbai"
+  },
+  "cash_sale": false
+}
